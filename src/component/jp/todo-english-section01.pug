@@ -1,0 +1,85 @@
+include ../mixins/commonTitle
+
+section.todo-english-section01
+	div.visual-wrapper
+		div.logo
+			img(src='./img/logo_eng.png')
+		h2 子どもが夢中になるはじめての英語
+		p トド英語は子どもが楽しく学習できる一人デジタル学習に特化したアプリです
+		div.cm-btn.btn-type-03 会員登録してクーポンをもらう
+			img(src="./img/btn_ico_04.png")
+	h2.cm-title なんで子どもが夢中になるの？
+	div.info-wrap.phonics-learning
+		div.title-info-wrap
+			img.sub-logo(src="./img/story_01.png")
+			h3 むずかしくない、楽しいフォニックス
+			p 暗記式のフォニックスはつまらない！いろんな学習ゲームで、楽しく遊んでるうちにフォニックスをマスター！
+		div.slide-warp
+			div.slide-wrap-inner
+				-var list = [{name: "文字と音の規則が自然と身につく", img: "./img/phonics_img_01.png"}, {name: "声に出して読む数々のアクティビティ", img: "./img/phonics_img_02.png"}, {name: "音読の基礎がしっかりできる", img: "./img/phonics_img_03.png"}, {name: "読めることで、英語に自信がつく", img: "./img/phonics_img_04.png"}]
+				each item in list
+					div.box
+						img(src= item.img)
+						p.desc= item.name
+		ul.slide-navigation
+			li.is-active
+			li
+			li
+
+	div.info-wrap.learning-system
+		div.title-info-wrap
+			img.sub-logo(src="./img/story_02.png")
+			h3 トド英語のデジタル学習システム
+			p 2,500個以上の英語ゲーム500冊以上の本と動画で毎回楽しい構成のデイリーコース！!
+		div.slide-warp
+			div.slide-wrap-inner
+				-var list = [{name: "指で動かしたり、絵を合わせたり、ゲーム感覚で楽しく学ぶ", img: "./img/system_img_01.png"}, {name: "毎日新しいデイリーコースで 飽きることなく、やることがわかりやすい", img: "./img/screenshot_05_jp.png"}, {name: "いつでも楽しめる動画コンテンツがいっぱい（毎月アップデートあり）", img: "./img/screenshot_06_jp.png"}, {name: "両親のラインに送られる学習通知", img: "./img/screenshot_08.png"}]
+				each item in list
+					div.box
+						img(src= item.img)
+						p.desc= item.name
+		ul.slide-navigation
+			li.is-active
+			li
+			li
+
+	div.info-wrap.learning-ai
+		div.title-info-wrap
+			img.sub-logo(src="./img/story_03.png")
+			h3 AIで基礎からしっかり学ぶ英語発音
+			p AIのリアルタイムコーチングで楽しく遊ぶするだけで、ネイティブ発音！
+		div.info-img
+			img(src="./img/ai.png")
+
+	div.info-wrap.learning-line
+		div.title-info-wrap
+			h3 BROWN & FRIENDSと一緒にさらに楽しく英語が学べる
+			p LINE FRIENDSのオリジナルキャラクターBROWN & FRIENDSが
+				br
+				| 子どもたちの英語学習を より楽しくしてくれます！
+		div.info-img
+			img(src="./img/img-linecharacter.png")
+
+	div.info-wrap.award
+		div.title-info-wrap
+			img.sub-logo(src="./img/story_04.png")
+			h3 世界で認められたデジタル学習方法論
+			p Global Learning Xprize優勝の世界最高水準のデジタル学習方法論で
+				br
+				| 本当に英語ができるようになる！
+		div.info-img
+			img(src="./img/award.png")
+		p.desc Global Learning Xprize優勝の世界最高水準のデジタル学習方法論で
+			br
+			| 本当に英語ができるようになる！
+
+	div.info-wrap.learning-point
+		h4 学習方法論の特徴
+		ul.list
+			-var list = [{title: "Independence", desc: "子どもたちが他の学習機関のサポートを受けなくても、読み書きする能力（literacy）と、数字に関する基礎技術（numeracy）を勉強するのに必要な基礎を提供します。", img: "./img/ic_point01.png"}, {title: "Motivation", desc: "自分自身に動機を付与し、自主的に学習に向うことができるように設計されています。", img: "./img/ic_point03.png"}, {title: "Digital Literacy", desc: "タブレット端末をベースとしたアプリケーションで、自然と デジタルリテラシーも育ちます。", img: "./img/ic_point02.png"}]
+			each item in list
+				li
+					img.icon(src= item.img)
+					dl
+						dt= item.title
+						dd= item.desc

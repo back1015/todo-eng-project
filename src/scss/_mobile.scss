@@ -1,0 +1,41 @@
+@include breakpoint(mobile) {
+    .todo-english-section01 {
+        .visual-wrapper {
+            @include vw-mo(width, 728);
+            @include vw-mo(background-size, 694 201);
+        }
+        .info-wrap {
+            @include vw-mo(width, 728);
+            text-align: center;
+            &.learning-point {
+                .list {
+                    flex-wrap: wrap;
+                    justify-content: center;
+                    li {
+                        margin: 10px;
+                    }
+                }
+            }
+        }
+    }
+    .todo-english-section03 {
+        .other-reviews {
+            width: 100%;
+            padding: 0 15px;
+        }
+    }
+    .todo-english-section04 {
+        .social-review-wrap {
+            width: 100%;
+            padding: 0 20px;
+        }
+        .review-visual-wrap,
+        .review-rate-wrap {
+            width: 100%;
+            margin: 0 auto;
+        }
+        .review-rate-wrap {
+            max-height: unset !important;
+        }
+    }
+}

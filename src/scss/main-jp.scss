@@ -1,0 +1,10 @@
+@import "./mixin/mixin";
+@import "./jp/mixin/reset";
+
+$component-name: "todo-english-contents";
+$basic-url: "../img";
+
+@import "./jp/desktop";
+@import "./jp/tablet";
+@import "./jp/mobile";
+@import "./jp/smobile";

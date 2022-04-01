@@ -1,0 +1,88 @@
+include mixins/commonTitle
+
+section.todo-english-section01
+	div.visual-wrapper
+		div.logo
+			img(src='./img/logo_eng.png')
+		h2 효과로 말하는 1등영어
+		p 토도영어 하나면
+			br.mo
+			| 미국 초등 2학년 과정까지 완성!
+		div.cm-btn.btn-type-03 무료체험하고 할인받기
+			img(src="./img/btn_ico_04.png")
+	h2.cm-title 토도영어
+		br.mo
+		| 왜 효과가 좋을까요?
+	div.info-wrap.phonics-learning
+		div.title-info-wrap
+			img.sub-logo(src="./img/story_01.png")
+			h3 쉽고 재미있는 파닉스 학습
+			p 소리의 규칙을 익혀 스스로 읽는
+				br.mo
+				| 즐거운 경험으로 영어 자신감이 생겨요
+		div.slide-warp
+			div.slide-wrap-inner
+				-var list = [{name: "소리 규칙을 익혀요", img: "./img/phonics_img_01.png"}, {name: "단어를 소리내어 읽고 뜻을 배워요", img: "./img/phonics_img_02.png"}, {name: "짧은 문장으로 읽기 기초를 다져요", img: "./img/phonics_img_03.png"}, {name: "스스로 스토리북을 읽고 영어 문해력을 키워요", img: "./img/phonics_img_04.png"}]
+				each item in list
+					div.box
+						img(src= item.img)
+						p.desc= item.name
+		ul.slide-navigation
+			li.is-active
+			li
+			li
+
+	div.info-wrap.learning-system
+		div.title-info-wrap
+			img.sub-logo(src="./img/story_02.png")
+			h3 학습 앱을 넘어선 ‘학습시스템’
+			p 기초 영어 완성을 꼼꼼하게
+				br.mo
+				| 돕는 학습 시스템이에요
+		div.slide-warp
+			div.slide-wrap-inner
+				-var list = [{name: "2,000개의 학습 콘텐츠를 담은 토도영어 앱", img: "./img/system_img_01.png"}, {name: "집으로 보내드리는 복습 워크시트", img: "./img/system_img_02.png"}, {name: "부모님의 카톡으로 보내드리는 학습 알림", img: "./img/system_img_03.png"}, {name: "영어를 직접 말하며 완성할 수 있는 토도라이브", img: "./img/system_img_04.png"}]
+				each item in list
+					div.box
+						img(src= item.img)
+						p.desc= item.name
+		ul.slide-navigation
+			li.is-active
+			li
+			li
+
+	div.info-wrap.learning-ai
+		div.title-info-wrap
+			img.sub-logo(src="./img/story_03.png")
+			h3 AI로 기초부터 단단하게
+				br.mo
+				| 배우는 영어 말하기
+			p AI의 실시간 발음 코칭과 함께 즐겁게
+				br.mo
+				| 말하는 어느새 원어민 발음!
+		div.info-img
+			img(src="./img/ai.png")
+
+	div.info-wrap.award
+		div.title-info-wrap
+			img.sub-logo(src="./img/story_04.png")
+			h3 세계적으로 인정받은
+				br.mo
+				| 디지털 학습 방법론
+			p Global Learning Xprize에서 우승하여 세계 최고의 학습 성과를 증명했어요
+		div.info-img
+			img(src="./img/award.png")
+		p.desc Global Learning Xprize는 전 세계 아동 문맹 퇴치를 위해
+			br
+			| Tesla의 Elon Musk가 후원한 글로벌 소프트웨어 경진대회 입니다
+
+	div.info-wrap.learning-point
+		h4 토도 학습 방법론의 특징
+		ul.list
+			-var list = [{title: "Independence", desc: "아이들이 다른 학습 기관에 도움을 받지 않고도 읽고 쓰는 능력 (문해력, literacy)을 쌓는데 필요한 기초를 제공해주어요.", img: "./img/ic_point01.png"}, {title: "Digital Literacy", desc: "태블릿 기반의 어플리케이션으로 자연스럽게  디지털 리터러시도 함께 키워주어요.", img: "./img/ic_point02.png"}, {title: "Motivation", desc: "스스로에게 동기를 부여하고, 자기주도 학습에 참여할 수 있도록 설계되었어요.", img: "./img/ic_point03.png"}]
+			each item in list
+				li
+					img.icon(src= item.img)
+					dl
+						dt= item.title
+						dd= item.desc

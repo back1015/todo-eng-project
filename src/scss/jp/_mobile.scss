@@ -1,0 +1,74 @@
+@include breakpoint(mobile) {
+    .todo-english-section01 {
+        .visual-wrapper {
+            @include vw-mo(width, 728);
+            @include vw-mo(background-size, 694 201);
+        }
+        .info-wrap {
+            @include vw-mo(width, 728);
+            text-align: center;
+            &.learning-point {
+                .list {
+                    flex-wrap: wrap;
+                    justify-content: center;
+                    li {
+                        margin: 10px;
+                    }
+                }
+            }
+        }
+    }
+
+    .todo-english-section03 {
+        .other-reviews {
+            width: 100%;
+            padding: 0 15px;
+        }
+    }
+    .todo-english-section04 {
+        .social-review-wrap {
+            width: 100%;
+            padding: 0 20px;
+            .review-visual-wrap {
+                display: inherit;
+                position: relative;
+                padding: 0;
+                .title {
+                    width: 100%;
+                    padding-top: 170px;
+                }
+                .visual {
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    transform: (translate(-50%, -50%));
+                    margin-top: -20px;
+                    img {
+                        width: 200px;
+                        height: 106px;
+                    }
+                }
+            }
+            .review-rate-wrap {
+                display: inherit;
+                padding: 31px 0 9px;
+                li {
+                    display: inherit;
+                    text-align: center;
+                }
+            }
+        }
+    }
+
+    .todo-english-section06 {
+        .membership-plan-wrap {
+            .plan-chart {
+                dl {
+                    &:last-of-type {
+                        margin: 0;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,331 @@
+@include breakpoint(smobile) {
+    .todo-english-section01 {
+        .cm-title {
+            font-size: 28px;
+            margin: 84px 20px 74px 20px;
+        }
+        .visual-wrapper {
+            width: 100%;
+            height: 440px;
+            border-radius: unset;
+            margin: 0;
+            .logo {
+                margin: 50px 0 30px 0;
+            }
+            p {
+                padding: 0 42px;
+                word-break: keep-all;
+            }
+            .cm-btn {
+                position: fixed;
+                border-radius: unset;
+                left: 0;
+                bottom: 0;
+                width: 100%;
+                z-index: 5;
+            }
+        }
+        .info-wrap {
+            width: 335px;
+            text-align: center;
+            .info-img {
+                width: inherit !important;
+                height: inherit !important;
+                img {
+                    width: 100% !important;
+                    height: auto !important;
+                }
+            }
+            &.award {
+                p {
+                    word-break: keep-all;
+                    padding: 8px 15px 0;
+                }
+                .desc {
+                    word-break: keep-all;
+                    padding: 12px 30px 0;
+                }
+            }
+            &.learning-point {
+                margin-bottom: 66px;
+                .list {
+                    flex-wrap: wrap;
+                    justify-content: center;
+                    li {
+                        width: 275px;
+                        height: unset;
+                        background: unset;
+                        border-radius: unset;
+                        padding: 0;
+                        margin: 0 0 44px 0;
+                        dd {
+                            word-break: keep-all;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .todo-english-section02 {
+        .curriculum-wrap {
+            width: 335px;
+            &.curriculum-box01 {
+                img {
+                    width: 100% !important;
+                }
+                .desc {
+                    word-break: keep-all;
+                    padding: 0 30px;
+                }
+            }
+            &.curriculum-box02 {
+                .interview {
+                    margin: 0 10px 99px;
+                }
+            }
+            &.curriculum-box03 {
+                .stage-view {
+                    width: 335px;
+                    height: 450px;
+                    .video {
+                        margin-bottom: 14px;
+                        video {
+                            border-radius: 14px;
+                            width: 309px;
+                            height: 230px;
+                        }
+                    }
+                }
+                .stage-tag {
+                    width: 190px;
+                    height: 53px;
+                    top: -20px;
+                    font-size: 20px;
+                }
+                .curriculum-stage {
+                    .level-ico {
+                        padding-top: 40px;
+                    }
+                }
+            }
+        }
+    }
+    .todo-english-section03 {
+        .other-reviews {
+            width: 100%;
+            padding: 0 30px;
+        }
+    }
+    .todo-english-section04 {
+        padding: 100px 0;
+        .social-review-wrap {
+            width: 335px;
+            padding: 0;
+            .review-visual-wrap {
+                display: unset;
+                text-align: center;
+                .title {
+                    width: 100%;
+                    margin-bottom: 34px;
+                }
+                .visual {
+                    width: 335px;
+                    img {
+                        width: 100%;
+                        height: auto;
+                    }
+                }
+            }
+            .review-rate-wrap {
+                max-height: unset;
+                padding: 21px 18px 0;
+                li {
+                    position: relative;
+                    width: 100% !important;
+                    margin: 0 0 22px 0 !important;
+                    height: 22px;
+
+                    .chart {
+                        position: absolute;
+                        top: 0;
+                        right: 0;
+                    }
+                }
+            }
+            .review-wrap {
+                margin: 41px auto 0;
+                width: 315px;
+            }
+        }
+        .review-visual-wrap,
+        .review-rate-wrap {
+            width: unset;
+        }
+    }
+    .todo-english-section05 {
+        .img {
+            width: inherit !important;
+            height: inherit !important;
+        }
+        .benefit-box01 {
+            width: 300px;
+            margin-bottom: 60px;
+            h3 {
+                word-break: keep-all;
+                br {
+                    display: none;
+                }
+            }
+            .sub-logo {
+                width: 100% !important;
+            }
+        }
+        .benefit-box02 {
+            width: 300px;
+            margin-bottom: 60px;
+            .sub-logo {
+                width: 100% !important;
+            }
+        }
+        .benefit-box03 {
+            width: 300px;
+            margin-bottom: 60px;
+            .sub-logo {
+                width: 211px !important;
+            }
+        }
+        .benefit-coupon-info {
+            .welcome-coupon {
+                margin: 0 auto;
+                padding: 31px 50px 0;
+                width: 335px;
+                height: 289px;
+            }
+            .notice {
+                margin: 20px auto 0;
+                width: 335px;
+            }
+        }
+    }
+    .todo-english-section06 {
+        .membership-plan-wrap {
+            width: 333px;
+            dd {
+                em {
+                    margin: 0 !important;
+                }
+            }
+            .btn-type-01 {
+                margin-top: -15px;
+            }
+        }
+        .membership-plan-compare {
+            width: 333px;
+            margin: 0 auto 40px;
+            .compare-box {
+                th,
+                td {
+                    font-size: 14px;
+                    line-height: 17px;
+
+                    &:nth-child(1) {
+                        width: 105px;
+                        text-align: center;
+                        padding: 0;
+                    }
+                    &:last-of-type {
+                        width: 80px;
+                    }
+                }
+                th {
+                    width: 103px;
+                    &.item {
+                        padding-top: 14px;
+                    }
+                    &.first {
+                        width: 152px;
+                        text-align: left;
+                        padding-left: 15px;
+                    }
+                }
+            }
+        }
+    }
+    .todo-english-section07 {
+        .membership-wrap {
+            width: 335px;
+            margin-bottom: 100px;
+            .sub-tit {
+                width: 275px;
+                word-break: keep-all;
+                margin: 0 auto;
+            }
+            p.img {
+                padding-bottom: 5px;
+                width: 315px;
+            }
+            br {
+                display: none;
+                &.mo {
+                    display: block;
+                }
+            }
+        }
+        .kakao-info {
+            width: 315px;
+            text-align: left;
+            .title {
+                padding-bottom: 5px;
+            }
+        }
+    }
+
+    .todo-english-footer {
+        height: unset;
+        &-inner {
+            padding: 60px 0 80px 0;
+            .footer-service {
+                padding: 0 0 30px 0;
+                display: block;
+                .sns {
+                    margin: 0 0 34px 0;
+                    li {
+                        margin: 0 25px;
+                    }
+                }
+                .region {
+                    margin: 0 auto;
+                }
+            }
+            .footer-company {
+                justify-content: center;
+                margin: 0 0 14px 0;
+            }
+            .copyright {
+                text-align: center;
+                span {
+                    &:first-of-type {
+                        margin-top: 14px;
+                        display: block;
+                    }
+                }
+            }
+        }
+    }
+
+    br.mo {
+        display: block;
+    }
+
+    .slide-warp {
+        .slide-wrap-inner {
+            .box {
+                img {
+                    border-radius: 14px;
+                    width: 335px;
+                    height: 206px;
+                }
+            }
+        }
+    }
+}

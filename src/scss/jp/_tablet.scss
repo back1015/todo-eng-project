@@ -1,0 +1,425 @@
+@include breakpoint(tablet) {
+    .todo-english-section01 {
+        .cm-title {
+            font-size: 28px;
+            line-height: 38px;
+            margin: 110px 0 120px 0;
+        }
+        .visual-wrapper {
+            @include vw-tb(width, 984);
+            height: 530px;
+            border-radius: 24px;
+            background-size: 694px 201px;
+            .logo {
+                margin: 45px 0 25px 0;
+                img {
+                    width: 120px;
+                    height: 98px;
+                }
+            }
+            h2 {
+                font-size: 32px;
+                line-height: 40px;
+            }
+            p {
+                font-size: 18px;
+                line-height: 27px;
+                margin-top: 5px;
+            }
+            .btn-type-03 {
+                margin-top: 27px;
+                width: 340px;
+                height: 67px;
+                font-size: 20px;
+            }
+        }
+        .info-wrap {
+            margin-bottom: 120px;
+            .title-info-wrap {
+                margin-bottom: 25px;
+                .sub-logo {
+                    width: 67px;
+                    height: auto;
+                }
+                h3 {
+                    padding-top: 8px;
+                    font-size: 24px;
+                    line-height: 32px;
+                }
+                p {
+                    font-size: 18px;
+                    line-height: 25px;
+                }
+            }
+            .info-img {
+                img {
+                    width: 100%;
+                }
+            }
+            &.learning-ai {
+                .info-img {
+                    img {
+                        width: 500px;
+                        height: auto;
+                    }
+                }
+            }
+            &.award {
+                .title-info-wrap {
+                    .sub-logo {
+                        width: 177px;
+                    }
+                }
+
+                .desc {
+                    font-size: 14px;
+                    line-height: 21px;
+                }
+            }
+            &.learning-point {
+                h4 {
+                    font-size: 22px;
+                    line-height: 30px;
+                }
+                .list {
+                    display: flex;
+                    li {
+                        width: 314px;
+                        height: 300px;
+                        border-radius: 14px;
+                        padding: 68px 22px 0;
+                        margin: 0 10px;
+                        .icon {
+                            width: 48px;
+                            height: 48px;
+                        }
+                        dt {
+                            padding-top: 8px;
+                            font-size: 20px;
+                            line-height: 28px;
+                        }
+                        dd {
+                            padding-top: 8px;
+                            font-size: 16px;
+                            line-height: 24px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .todo-english-section02 {
+        padding: 110px 0;
+        .cm-title {
+            font-size: 28px;
+            line-height: 38px;
+            margin: 0 0 40px 0;
+        }
+        .curriculum-box01 {
+            margin-bottom: 100px;
+            h3 {
+                font-size: 22px;
+                line-height: 30px;
+            }
+            .desc {
+                font-size: 18px;
+                line-height: 26px;
+            }
+        }
+        .curriculum-box02 {
+            .interview {
+                max-width: 314px;
+                margin: 0 10px 100px;
+                .info-txt {
+                    height: 215px;
+                    padding: 30px 20px;
+                    .desc {
+                        font-size: 16px;
+                        line-height: 25px;
+                        padding: 0 0 25px 0;
+                    }
+                    .name {
+                        font-size: 16px;
+                        line-height: 24px;
+                    }
+                    .position {
+                        font-size: 16px;
+                        line-height: 24px;
+                    }
+                }
+                .play {
+                    position: absolute;
+                    top: 140px;
+                }
+            }
+        }
+        .curriculum-box03 {
+            .curriculum-stage {
+                h3 {
+                    font-size: 24px;
+                    line-height: 32px;
+                    padding-bottom: 16px;
+                }
+                p.sub_title {
+                    font-size: 18px;
+                    line-height: 26px;
+                }
+                .stage-view {
+                    border-radius: 14px;
+                    height: 677px;
+                    margin-top: 55px;
+                    .desc {
+                        font-size: 18px;
+                        line-height: 25px;
+                    }
+                }
+                .level-ico {
+                    padding-top: 50px;
+                }
+                .stage-info-txt {
+                    font-size: 18px;
+                    line-height: 25px;
+                }
+            }
+        }
+        .btn-type-01 {
+            width: 204px;
+            height: 44px;
+            min-height: 44px;
+            font-size: 16px;
+        }
+    }
+
+    .todo-english-section03 {
+        padding: 110px 0 140px 0;
+        .title-box {
+            margin-bottom: 50px;
+            text-align: center;
+            width: 335px;
+            .sub-logo {
+                margin-bottom: 14px;
+            }
+            h2 {
+                font-size: 28px;
+                line-height: 38px;
+            }
+        }
+        .slide-warp {
+            height: inherit;
+        }
+        .review-item {
+            position: relative;
+            min-width: 314px;
+            margin: 0 10px;
+            display: flex;
+            flex-direction: column;
+            img.review-pic {
+                width: 100%;
+                border-top-left-radius: 14px;
+                border-top-right-radius: 14px;
+            }
+            .review-txt {
+                min-height: unset;
+                padding: 37px;
+                border-bottom-left-radius: 14px;
+                border-bottom-right-radius: 14px;
+            }
+            .play {
+                position: absolute;
+                top: 144px;
+                right: 20px;
+            }
+        }
+        .other-reviews {
+            width: 650px;
+            li {
+                &:last-of-type {
+                    padding-bottom: 0;
+                }
+            }
+        }
+        .drag-navigation {
+            margin: 0 0 40px 0;
+        }
+    }
+
+    .todo-english-section04 {
+        .social-review-wrap {
+            width: 100%;
+            padding: 0 10px;
+        }
+    }
+
+    .todo-english-section05 {
+        padding: 110px 0;
+        .title-box {
+            margin-bottom: 100px;
+            .sub-log {
+                width: 64px;
+                height: auto;
+                margin-bottom: 14px;
+            }
+            h2 {
+                font-size: 28px;
+                line-height: 38px;
+            }
+        }
+        .benefit-wrap {
+            margin-bottom: 80px;
+            &.benefit-box03 {
+                margin-bottom: 20px;
+                h3 {
+                    em {
+                        margin: 10px 0;
+                    }
+                }
+                p.img {
+                    img {
+                        width: 294px;
+                        height: auto;
+                    }
+                }
+            }
+            h3 {
+                font-size: 22px;
+                line-height: 30px;
+                padding-bottom: 18px;
+                em {
+                    font-size: 16px;
+                    line-height: 24px;
+                }
+            }
+            p.img {
+                img {
+                    width: 500px;
+                    height: auto;
+                }
+            }
+        }
+        .benefit-coupon-info {
+            margin-top: 30px;
+        }
+        .btn-type-02 {
+            margin-top: 80px;
+            font-size: 18px;
+            width: 315px;
+            height: 59px;
+        }
+    }
+
+    .todo-english-section06 {
+        padding: 100px 0;
+        .title-box {
+            .sub-log {
+                width: 64px;
+                height: auto;
+                margin-bottom: 14px;
+            }
+            h2 {
+                font-size: 28px;
+                line-height: 38px;
+            }
+        }
+        .btn-type-03 {
+            width: 315px;
+            height: 59px;
+            font-size: 18px;
+        }
+    }
+
+    .todo-english-section07 {
+        padding: 110px 20px;
+        .membership-wrap {
+            h3 {
+                font-size: 24px;
+                line-height: 32px;
+                padding-bottom: 4px;
+            }
+            p.sub-tit {
+                font-size: 20px;
+                line-height: 28px;
+                padding-bottom: 20px;
+            }
+            p.img {
+                padding-bottom: 14px;
+            }
+            p.desc {
+                font-size: 16px;
+                line-height: 24px;
+            }
+        }
+        .btn-wrap {
+            margin-bottom: 80px;
+            .cm-btn {
+                width: 315px;
+                height: 59px;
+                min-height: 59px;
+                font-size: 18px;
+                margin-bottom: 20px;
+            }
+        }
+        .kakao-info {
+            .title {
+                padding-bottom: 15px;
+            }
+
+            .btn-type-04 {
+                margin: 30px auto 0;
+                width: 315px;
+                height: 59px;
+                min-height: 59px;
+            }
+        }
+    }
+
+    .todo-english-footer {
+        &-inner {
+            margin: 0 20px;
+            max-width: 1185px;
+            .footer-company {
+                justify-content: center;
+                margin: 0 0 4px 0;
+                flex-wrap: wrap;
+                li {
+                    margin: 0 0 10px 0;
+                }
+            }
+        }
+    }
+
+    .kakao-chat-btn {
+        width: 70px;
+        height: 70px;
+        font-size: 11px;
+        img {
+            width: 21px;
+            height: auto;
+            margin: 0;
+        }
+    }
+
+    .slide-warp {
+        .slide-wrap-inner {
+            max-width: 980px;
+            width: 100%;
+            .box {
+                margin-right: 20px;
+                img {
+                    border-radius: 14px;
+                    width: 335px;
+                    height: 206px;
+                }
+                .desc {
+                    padding-top: 12px;
+                    font-size: 16px;
+                    line-height: 24px;
+                }
+            }
+        }
+    }
+
+    .slide-navigation {
+        margin-top: 25px;
+    }
+}

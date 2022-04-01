@@ -1,0 +1,9 @@
+@import "./mixin/reset";
+
+$component-name: "todo-english-contents";
+$basic-url: "../img";
+
+@import "desktop";
+@import "tablet";
+@import "mobile";
+@import "smobile";
