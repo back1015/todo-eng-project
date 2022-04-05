@@ -6,7 +6,8 @@
             margin: 110px 0 120px 0;
         }
         .visual-wrapper {
-            @include vw-tb(width, 984);
+            max-width: 984px;
+
             height: 530px;
             border-radius: 24px;
             background-size: 694px 201px;

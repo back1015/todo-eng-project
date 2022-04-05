@@ -1,7 +1,7 @@
 @include breakpoint(mobile) {
     .todo-english-section01 {
         .visual-wrapper {
-            @include vw-mo(width, 728);
+            max-width: 728px;
             @include vw-mo(background-size, 694 201);
         }
         .info-wrap {

@@ -1,5 +1,7 @@
 @include breakpoint(smobile) {
     .todo-english-section01 {
+        padding: 0;
+        max-width: 100%;
         .cm-title {
             font-size: 28px;
             margin: 84px 20px 74px 20px;
