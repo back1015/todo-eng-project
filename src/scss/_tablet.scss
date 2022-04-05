@@ -7,9 +7,8 @@
         }
         .visual-wrapper {
             max-width: 984px;
-
             height: 530px;
-            border-radius: 24px;
+            border-radius: 14px;
             background-size: 694px 201px;
             .logo {
                 margin: 45px 0 25px 0;
@@ -66,6 +65,11 @@
                         width: 177px;
                     }
                 }
+                .info-img {
+                    img {
+                        border-radius: 14px;
+                    }
+                }
                 .desc {
                     font-size: 14px;
                     line-height: 21px;
@@ -117,6 +121,9 @@
                 font-size: 22px;
                 line-height: 30px;
             }
+            img {
+                border-radius: 14px;
+            }
             .desc {
                 font-size: 18px;
                 line-height: 26px;
@@ -126,9 +133,15 @@
             .interview {
                 max-width: 314px;
                 margin: 0 10px 100px;
+                img {
+                    border-top-left-radius: 14px;
+                    border-top-right-radius: 14px;
+                }
                 .info-txt {
                     height: 215px;
                     padding: 30px 20px;
+                    border-bottom-left-radius: 14px;
+                    border-bottom-right-radius: 14px;
                     .desc {
                         font-size: 18px;
                         line-height: 25px;
@@ -376,6 +389,9 @@
         }
         .benefit-coupon-info {
             margin-top: 30px;
+            .welcome-coupon {
+                border-radius: 14px;
+            }
         }
         .btn-type-02 {
             margin-top: 80px;
@@ -396,6 +412,54 @@
             h2 {
                 font-size: 28px;
                 line-height: 38px;
+            }
+        }
+        .membership-plan-wrap {
+            border-radius: 14px;
+            .navigation {
+                div {
+                    &:first-of-type {
+                        border-radius: 14px 0 0 0;
+                    }
+                    &:last-of-type {
+                        border-radius: 0 14px 0 0;
+                    }
+                }
+            }
+            .plan-chart {
+                border-bottom-left-radius: 14px;
+                border-bottom-right-radius: 14px;
+            }
+        }
+        .membership-plan-compare {
+            .compare-box {
+                table {
+                    border-radius: 14px;
+                }
+                th {
+                    &.item {
+                        border-bottom-left-radius: 14px;
+                    }
+                }
+                tr {
+                    &:first-of-type {
+                        th {
+                            &:first-of-type {
+                                border-top-left-radius: 14px;
+                            }
+
+                            &:last-of-type {
+                                border-top-right-radius: 14px;
+                            }
+                        }
+                    }
+
+                    &:last-of-type {
+                        td:last-of-type {
+                            border-bottom-right-radius: 14px;
+                        }
+                    }
+                }
             }
         }
         .btn-type-03 {
