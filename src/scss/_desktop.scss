@@ -417,6 +417,13 @@
             position: absolute;
             top: 180px;
             right: 20px;
+            width: 42px;
+            height: 42px;
+            img {
+                border-radius: inherit;
+                width: 100%;
+                height: 100%;
+            }
         }
     }
     .other-reviews {
@@ -1194,7 +1201,7 @@
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    font-weight: 800;
+    font-weight: 700;
     font-size: 14px;
     line-height: 16px;
     letter-spacing: -0.5px;
@@ -1334,35 +1341,35 @@ h2.cm-title {
     width: 24px;
     height: 24px;
     &.ic-pink-a {
-        background: url("#{$basic-url}/ic-userrate-pink-a.png") 0 0 no-repeat;
+        background: url("#{$basic-url}/ic-userrate-pink-a.svg") 0 0 no-repeat;
         background-size: cover;
     }
     &.ic-pink-b {
-        background: url("#{$basic-url}/ic-userrate-pink-b.png") 0 0 no-repeat;
+        background: url("#{$basic-url}/ic-userrate-pink-b.svg") 0 0 no-repeat;
         background-size: cover;
     }
     &.ic-pink-c {
-        background: url("#{$basic-url}/ic-userrate-pink-c.png") 0 0 no-repeat;
+        background: url("#{$basic-url}/ic-userrate-pink-c.svg") 0 0 no-repeat;
         background-size: cover;
     }
     &.ic-pink-d {
-        background: url("#{$basic-url}/ic-userrate-pink-d.png") 0 0 no-repeat;
+        background: url("#{$basic-url}/ic-userrate-pink-d.svg") 0 0 no-repeat;
         background-size: cover;
     }
     &.ic-gray-a {
-        background: url("#{$basic-url}/ic-userrate-gray-a.png") 0 0 no-repeat;
+        background: url("#{$basic-url}/ic-userrate-gray-a.svg") 0 0 no-repeat;
         background-size: cover;
     }
     &.ic-gray-b {
-        background: url("#{$basic-url}/ic-userrate-gray-b.png") 0 0 no-repeat;
+        background: url("#{$basic-url}/ic-userrate-gray-b.svg") 0 0 no-repeat;
         background-size: cover;
     }
     &.ic-gray-c {
-        background: url("#{$basic-url}/ic-userrate-gray-c.png") 0 0 no-repeat;
+        background: url("#{$basic-url}/ic-userrate-gray-c.svg") 0 0 no-repeat;
         background-size: cover;
     }
     &.ic-gray-d {
-        background: url("#{$basic-url}/ic-userrate-gray-d.png") 0 0 no-repeat;
+        background: url("#{$basic-url}/ic-userrate-gray-d.svg") 0 0 no-repeat;
         background-size: cover;
     }
 }
@@ -1704,24 +1711,27 @@ h2.cm-title {
     line-height: 20px;
     font-weight: 800;
     color: #fff;
-    background: url("#{$basic-url}/ic_state.png") 0 0 no-repeat;
+    background: url("#{$basic-url}/ic_state.svg") 0 0 no-repeat;
     &.on {
-        background: url("#{$basic-url}/ic_state_active.png") 0 0 no-repeat;
         &.step01,
         &.step05 {
-            background-position: 0 0;
+            background: url("#{$basic-url}/ic_state_active01.svg") 0 0 no-repeat;
+            background-size: cover;
         }
         &.step02,
         &.step06 {
-            background-position: -36px 0;
+            background: url("#{$basic-url}/ic_state_active02.svg") 0 0 no-repeat;
+            background-size: cover;
         }
         &.step03,
         &.step07 {
-            background-position: -72px 0;
+            background: url("#{$basic-url}/ic_state_active03.svg") 0 0 no-repeat;
+            background-size: cover;
         }
         &.step04,
         &.step08 {
-            background-position: -108px 0;
+            background: url("#{$basic-url}/ic_state_active04.svg") 0 0 no-repeat;
+            background-size: cover;
         }
     }
 }
