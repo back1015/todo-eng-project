@@ -8,7 +8,7 @@
         .visual-wrapper {
             max-width: 984px;
             height: 530px;
-            border-radius: 24px;
+            border-radius: 14px;
             background-size: 694px 201px;
             .logo {
                 margin: 45px 0 25px 0;
@@ -70,7 +70,11 @@
                         width: 177px;
                     }
                 }
-
+                .info-img {
+                    img {
+                        border-radius: 14px;
+                    }
+                }
                 .desc {
                     font-size: 14px;
                     line-height: 21px;
@@ -122,6 +126,9 @@
                 font-size: 22px;
                 line-height: 30px;
             }
+            img {
+                border-radius: 14px;
+            }
             .desc {
                 font-size: 18px;
                 line-height: 26px;
@@ -131,6 +138,10 @@
             .interview {
                 max-width: 314px;
                 margin: 0 10px 100px;
+                img {
+                    border-top-left-radius: 14px;
+                    border-top-right-radius: 14px;
+                }
                 .info-txt {
                     height: 215px;
                     padding: 30px 20px;
@@ -305,6 +316,9 @@
         }
         .benefit-coupon-info {
             margin-top: 30px;
+            .welcome-coupon {
+                border-radius: 14px;
+            }
         }
         .btn-type-02 {
             margin-top: 80px;

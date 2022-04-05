@@ -54,9 +54,9 @@ const img = (done) => {
 
 const styles = (done) => {
     gulp.src(routers.scss.src)
-        .pipe(sourcemaps.init())
+        // .pipe(sourcemaps.init())
         .pipe(sass.sync({ outputStyle: "compact" }).on("error", sass.logError))
-        .pipe(sourcemaps.write())
+        // .pipe(sourcemaps.write())
         .pipe(autopre({ overrideBrowserslist: ["last 2 versions"], cascade: false }))
         .pipe(gulp.dest(routers.scss.dest));
     done();
@@ -79,7 +79,7 @@ const font = (done) => {
 
 const watch = () => {
     gulp.watch(routers.pug.watch, pug);
-    // gulp.watch(routers.img.src, img);
+    gulp.watch(routers.img.src, img);
     gulp.watch(routers.scss.watch, styles);
     gulp.watch(routers.js.watch, js);
     gulp.watch(routers.fonts.src, font);

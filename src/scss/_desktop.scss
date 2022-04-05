@@ -491,6 +491,14 @@
                     color: #372c77;
                 }
             }
+            .visual {
+                width: 260px;
+                height: 227px;
+                img {
+                    width: 100%;
+                    height: auto;
+                }
+            }
         }
         .review-total-txt {
             font-weight: 400;
