@@ -56,14 +56,6 @@
                     width: 100%;
                 }
             }
-            &.learning-ai {
-                .info-img {
-                    img {
-                        width: 500px;
-                        height: auto;
-                    }
-                }
-            }
             &.award {
                 .title-info-wrap {
                     .sub-logo {
@@ -226,7 +218,6 @@
             display: flex;
             flex-direction: column;
             img.review-pic {
-                width: 320px;
                 height: 206px;
                 border-top-left-radius: 14px;
                 border-top-right-radius: 14px;
