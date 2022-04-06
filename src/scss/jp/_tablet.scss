@@ -52,6 +52,7 @@
                 }
             }
             .info-img {
+                width: 500px;
                 img {
                     width: 100%;
                 }
@@ -332,6 +333,11 @@
                 line-height: 38px;
             }
         }
+        .membership-plan-wrap {
+            .plan-chart {
+                border-radius: 14px;
+            }
+        }
         .btn-type-03 {
             width: 315px;
             height: 59px;
@@ -370,16 +376,13 @@
                 margin-bottom: 20px;
             }
         }
-        .kakao-info {
-            .title {
-                padding-bottom: 15px;
-            }
-
+        .union-info {
             .btn-type-04 {
-                margin: 30px auto 0;
                 width: 315px;
                 height: 59px;
                 min-height: 59px;
+                font-size: 18px;
+                margin-bottom: 20px;
             }
         }
     }
