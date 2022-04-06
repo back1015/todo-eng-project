@@ -177,3 +177,6 @@ a {
     cursor: pointer;
     position: relative;
 }
+img {
+    backface-visibility: hidden;
+}

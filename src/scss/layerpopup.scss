@@ -658,7 +658,38 @@
                 color: #fff;
                 font-size: 20px;
                 border-color: #f7419c;
+                img {
+                    width: 21px;
+                    height: auto;
+                    transform: translateY(-2px);
+                }
             }
+        }
+    }
+    .info-wrap-mo {
+        padding-top: 32px;
+        padding-bottom: 20px;
+        display: block;
+        padding-bottom: 20px;
+        text-align: center;
+        h4 {
+            font-size: 20px;
+            line-height: 28px;
+            padding-bottom: 9px;
+        }
+        p {
+            font-size: 16px;
+            line-height: 24px;
+            padding-bottom: 20px;
+        }
+        .btn-wrap {
+            display: none;
+        }
+        .btn-download {
+            width: 270px;
+            height: 62px;
+            margin: 0 auto 10px;
+            font-weight: 800;
         }
     }
 }

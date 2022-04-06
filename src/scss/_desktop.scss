@@ -839,7 +839,7 @@
                     border-radius: 100px;
                     font-weight: 700;
                     font-size: 13px;
-                    line-height: 23px;
+                    line-height: 22px;
                     color: #fff;
                     justify-content: center;
                     align-items: center;
@@ -1094,6 +1094,11 @@
             margin: 30px auto 0;
             width: 320px;
             height: 63px;
+            img {
+                width: 22px;
+                height: auto;
+                transform: translateY(-1px);
+            }
         }
     }
 }
